@@ -1,0 +1,27 @@
+{
+  "name": "ケンシュウリレキ｜研修の履歴・資格・免許の記録",
+  "short_name": "ケンシュウリレキ",
+  "description": "受けた研修、免許・資格、研究発表や校務の経験を年度ごとに記録。分野のかたよりがひと目でわかり、今年のめあてと見くらべられます。期限のある資格は近づくと知らせます。管理職との面談や異動のときに出せる履歴書ふうの1枚を印刷。ケンシュウキロクから",
+  "id": "/kenshuu-rireki/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1d4ed8",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
